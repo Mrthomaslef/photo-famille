@@ -1,0 +1,12 @@
+photos/
+videos/
+themes_organises/
+data/extracted_raw.json
+data/vision_analysis.json
+analyze_vision
+.DS_Store
+thumbs/
+data/catalog.js
+data/catalog.json
+__pycache__/
+whatsapp_local.json
