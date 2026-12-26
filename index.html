@@ -6,7 +6,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="theme-color" content="#0b0d11" />
-  <title>Famille Fontenay — Album</title>
+  <title>Album Famille</title>
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="icon" type="image/png" href="icon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -631,7 +631,7 @@
         <div class="brand">
           <div class="brand-icon">📸</div>
           <div class="brand-text">
-            <div class="brand-title" id="header-title">Famille Fontenay</div>
+            <div class="brand-title" id="header-title">Album Famille</div>
             <div class="brand-count" id="header-count">1 432 photos</div>
           </div>
         </div>
@@ -646,7 +646,7 @@
       <div class="search-row" id="search-row">
         <div class="search-input-wrap">
           <span class="s-icon">🔍</span>
-          <input type="search" id="search-input" placeholder="Chercher (Émile, crabe, Yport, Corse, ski, golf...)" />
+          <input type="search" id="search-input" placeholder="Chercher (prénom, mer, ski, jardin...)" />
           <button class="clear-search" id="btn-clear-search">✕</button>
         </div>
       </div>
@@ -783,8 +783,8 @@
 
       const MONTHS_FR = ["", "Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"];
       const SHORT_THEME_NAMES = {
-        "emile": "Émile",
-        "mer_vacances": "Mer & Corse",
+        
+        "mer_vacances": "Mer & Vacances",
         "nature_balades": "Jardin & Ferme",
         "maison_cocooning": "Maison",
         "famille_fetes": "Fêtes & Famille",
@@ -991,7 +991,7 @@
         // Tags
         const tagsEl = document.getElementById("lb-tags");
         tagsEl.innerHTML = "";
-        if (p.sender && p.sender !== "Famille Fontenay") {
+        if (p.sender && !/^famille /i.test(p.sender)) {
           const s = document.createElement("span");
           s.className = "lb-tag";
           s.textContent = "👤 " + p.sender;
